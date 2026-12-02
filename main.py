@@ -3,7 +3,7 @@
 
 Writes the single text message a thirsty houseplant sends its owner
 after a week without water to /output/entry.txt. One line, 17 words,
-100 characters: the plant has started eating its own leaves, and they
+101 characters: the plant has started eating its own leaves, and they
 taste like betrayal. Python 3, no dependencies.
 """
 
